@@ -1,5 +1,11 @@
 # @punji/ui
 
+## 0.6.0
+
+### Minor Changes
+
+- [#144](https://github.com/20was/punji-ui/pull/144) [`1ba3b18`](https://github.com/20was/punji-ui/commit/1ba3b18d1aea816ae599ecfdee495435a40648a7) Thanks [@20was](https://github.com/20was)! - `PunjiIcon` from `@punji/ui/punji-icon`: the icon the Punji app draws for each feature (Portfolio, Heat map, IPO results, money categories), outline or filled tile, from the app's own icon data, so a web page and the app show the same icon for one feature.
+
 ## 0.5.1
 
 ### Patch Changes

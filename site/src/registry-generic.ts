@@ -984,6 +984,6 @@ export const GENERIC_PAGES: readonly PageDef[] = [
         "Not included: the stock, chart and watchlist pages' own icon files (`me/pages/*/icons.tsx`), which draw product-specific marks.",
       ],
     },
-    related: ['status-tag', 'list-filter'],
+    related: ['status-tag', 'list-filter', 'punji-icon'],
   },
 ];

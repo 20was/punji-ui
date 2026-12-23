@@ -2,6 +2,7 @@ import { BalanceHistoryChart, CashFlowChart, CorrelationMatrix, DataFreshness, E
 import { Accordion, AlertListEmpty, AlertRow, AlertRowCompact, AlertRowList, AlertRowSkeleton, AlertSummary, AlertSummaryNote, AlertSummarySection, BarList, Breadcrumb, BreadthChart, BrokerBadge, Card, Card as PoCard, CardSection, CardSectionRow, Figure, HeadlineList, InstrumentHeader, kagiType, lineBreakType, LinkRow, LinkRowList, MenuButton, MoneyDisplay, MonthStrip, pointFigureType, PriceOnlyChart, PrivateAmount, rangeBarsType, RatingChangeList, RatingChangeRow, RatingChip, RatingScale, renkoType, RouteAnnouncer, ScrollTable, SettingList, SettingRow, SkipLink, StatusTag, ThemeProvider, type ColumnDef, type WatchlistQuote, Watchlist } from '@punji/ui';
 import { performanceDates, performanceSeries, sampleBars, sampleBreadthDays, sampleConstituents } from '../../fixtures/market-data.ts';
 import { type ReactNode, useState } from 'react';
+import { PunjiIcon } from '@punji/ui/punji-icon';
 // new:component inserts imports above this line
 
 // Visual fixtures for components scaffolded with `npm run new:component <name>` (docs/CONTRIBUTING-COMPONENT.md).
@@ -829,6 +830,10 @@ function EarningsCalendarFixture() {
 }
 
 
+function PunjiIconFixture() {
+  return <div style={{ display: 'flex', gap: 12 }}><PunjiIcon name="portfolio" /><PunjiIcon name="heat-map" /><PunjiIcon name="card" variant="tile" /><PunjiIcon name="discussion" label="Discussions" /></div>;
+}
+
 // new:component inserts fixtures above this line
 
 export const communityRegistry: Record<string, () => ReactNode> = {
@@ -888,5 +893,6 @@ export const communityRegistry: Record<string, () => ReactNode> = {
   'volatility-smile': VolatilitySmileFixture,
   'economic-calendar': EconomicCalendarFixture,
   'earnings-calendar': EarningsCalendarFixture,
+  'punji-icon': PunjiIconFixture,
   // new:component inserts registry entries above this line
 };

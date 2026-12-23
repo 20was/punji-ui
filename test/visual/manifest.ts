@@ -214,6 +214,7 @@ export const fixtures: readonly FixtureMeta[] = [
   { id: 'yield-curve-chart', title: 'YieldCurveChart inverted, normal time-scale and term structure' },
   { id: 'style-grid', title: 'StyleGrid weights and placement only' },
   { id: 'seasonality-chart', title: 'SeasonalityChart BS months and short history' },
+  { id: 'punji-icon', title: 'PunjiIcon', pending: true },
   // new:component inserts fixtures above this line
 ];
 

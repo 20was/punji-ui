@@ -2287,5 +2287,23 @@ export const COMMUNITY_PAGES: readonly PageDef[] = [
     responsive: ['Under `listBelow` (default 560px container width) the map becomes a sorted list with 48px rows and the same drill-in, so nothing is a speck at 390px.'],
     related: ['market-heatmap', 'market-movers', 'stock-table'],
   },
+  {
+    slug: 'punji-icon',
+    title: 'PunjiIcon',
+    stability: 'beta',
+    description: 'PunjiIcon draws the Punji app\'s own icon for each feature, outline or filled tile, so a web page and the app show the same icon for Portfolio or IPO.',
+    lead: 'The icon the Punji app draws for each feature, on the web, from the same data.',
+    group: 'foundations',
+    kind: 'component',
+    summary: 'PunjiIcon draws one of the Punji app\'s feature icons (Portfolio, Heat map, IPO results, a money category) from the data the app itself draws, copied byte for byte from punji-app, so the two never drift. Each icon has an outline glyph for rows and lists and a filled glyph for a coloured tile. It is decorative unless given a label. It is not a UI control set: close, chevron and search come from Icons.',
+    use: ['Beside a feature\'s name in a list, menu or card, where the app shows the same feature.', 'Inside a coloured tile (variant tile) for a feature grid.'],
+    avoid: ['For a control (close, back, search, sort): use Icons.', 'For a stock or a sector: use their logo or sector tile.'],
+    api: [{ name: 'PunjiIcon', module: 'punji-icon' }],
+    examples: [{ id: 'basic', title: 'Feature rows and tiles' }],
+    keyboard: ['Not interactive.'],
+    accessibility: ['Decorative by default (aria-hidden): the text beside it names the feature.', 'With label it is role img with that name, for an icon that stands alone.', 'Knockouts draw in --pu-color-surface; a tile sets it to its own colour, so the cut-outs keep their contrast.'],
+    responsive: ['Fixed size in px; nothing changes on a phone.'],
+    related: ['icons', 'card'],
+  },
   // new:component inserts pages above this line
 ];

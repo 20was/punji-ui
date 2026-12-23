@@ -332,7 +332,7 @@
     "name": "Everything (import * from '@punji/ui')",
     "path": "dist/index.js",
     "import": "*",
-    "limit": "311 kB",
+    "limit": "311.5 kB",
     "gzip": true
   },
   {

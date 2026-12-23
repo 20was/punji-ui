@@ -1,0 +1,8 @@
+/* Punji UI styles.
+   Styles for PunjiIcon. Needs tokens.css and base.css (styles.css has everything). Colours, type and space from --pu-* tokens only. */
+@layer punji.components {
+  .pu-punji-icon { display: inline-block; flex-shrink: 0; vertical-align: middle; color: inherit }
+  /* Knockouts (k) and covers (b) draw in the surface colour; a tile sets --pu-color-surface to its own colour. */
+  .pu-punji-icon-k { stroke: var(--pu-color-surface) }
+  .pu-punji-icon-b { fill: var(--pu-color-surface) }
+}

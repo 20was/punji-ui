@@ -332,7 +332,7 @@
     "name": "Everything (import * from '@punji/ui')",
     "path": "dist/index.js",
     "import": "*",
-    "limit": "306.90 kB",
+    "limit": "311.5 kB",
     "gzip": true
   },
   {
@@ -2635,6 +2635,20 @@
     "path": "dist/market-heatmap/GroupedMarketHeatmap.js",
     "import": "*",
     "limit": "5.8 kB",
+    "gzip": true
+  },
+  {
+    "name": "punji-icon (import from '@punji/ui/punji-icon'), the whole Punji icon set's data",
+    "path": "dist/punji-icon/PunjiIcon.js",
+    "import": "*",
+    "limit": "9 kB",
+    "gzip": true
+  },
+  {
+    "name": "PunjiIcon CSS",
+    "path": "dist/css/punji-icon.css",
+    "limit": "0.5 kB",
+    "rolldown": false,
     "gzip": true
   }
 ]

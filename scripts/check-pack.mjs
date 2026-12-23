@@ -16,6 +16,7 @@ import { readFileSync } from 'node:fs';
 // MetricTile: JS, declarations, CSS) brings it to ~713 KiB.
 // .size-limit.json takes no comments: the "Everything" budget went 45 -> 49 kB gzip (about +3.2 kB of real new JS) and
 // styles.css 18.4 -> 20.4 kB gzip (about +1.6 kB of CSS) for the same second batch.
+// PunjiIcon (the app's 121 feature icons as data): "Everything" 306.90 -> 311 kB gzip, measured 309.82 kB (+2.92 kB of icon path data).
 // The market components (StockTable, MarketMovers, MarketIndices, MarketStatus, PriceLimitIndicator,
 // Watchlist, MarketHeatmap: JS, declarations, CSS) add ~88 kB, bringing it to ~802 KiB.
 // The accounting components (ledger helpers, DebitCredit, LedgerTable, JournalEntryView, TrialBalance, StatementTable,
@@ -34,7 +35,7 @@ import { readFileSync } from 'node:fs';
 // ReconciliationMatcher (JS, declarations, CSS) on the merged main: measured 2,243,594 B; ~3% headroom.
 // Payment fields (pure checks, inputs, CSS) and the locale layer with ne, hi and bn packs, merged with main through #47: measured 2,399,225 B; ~3% headroom.
 // RiskMeter and the invest helpers (XIRR, SIP, units, cover: JS, declarations, CSS) on top: measured 2,452,997 B; ~3% headroom.
-const MAX_UNPACKED = 4209 * 1024; // PayoffChart, VolatilitySmile, EconomicCalendar, EarningsCalendar and the KLineChart adapter (JS, declarations with prop docs, CSS) measured 3,918,894 B (3827 KiB) with the merged main; ~1.4% headroom. Menu parity and app-shell modules on top: measured 3,616,541 B (3532 KiB), ~2% headroom. The statement charts (SankeyChart, EarningsChart, BalanceHistoryChart: JS, declarations, CSS) measured 3,069,449 B (2998 KiB) with other main changes; ~1.4% headroom. Menu, Breadcrumb and Accordion took it to ~2482 KiB; the market primitives (MarketStatus offline and session sentence, InstrumentHeader, BrokerBadge, HeadlineList, rating, MonthStrip, BarList, price alerts: JS, declarations with prop docs, CSS) measured 2,805,088 B (2739 KiB); ~3% headroom.
+const MAX_UNPACKED = 4301 * 1024; // PunjiIcon and the app's 121 feature icons (compact data, a names-only .d.ts, CSS) measured 4,316,999 B (4216 KiB); ~2% headroom. PayoffChart, VolatilitySmile, EconomicCalendar, EarningsCalendar and the KLineChart adapter (JS, declarations with prop docs, CSS) measured 3,918,894 B (3827 KiB) with the merged main; ~1.4% headroom. Menu parity and app-shell modules on top: measured 3,616,541 B (3532 KiB), ~2% headroom. The statement charts (SankeyChart, EarningsChart, BalanceHistoryChart: JS, declarations, CSS) measured 3,069,449 B (2998 KiB) with other main changes; ~1.4% headroom. Menu, Breadcrumb and Accordion took it to ~2482 KiB; the market primitives (MarketStatus offline and session sentence, InstrumentHeader, BrokerBadge, HeadlineList, rating, MonthStrip, BarList, price alerts: JS, declarations with prop docs, CSS) measured 2,805,088 B (2739 KiB); ~3% headroom.
 const [info] = JSON.parse(execFileSync('npm', ['pack', '--dry-run', '--json', '--ignore-scripts'], { encoding: 'utf8' }));
 const always = new Set(['package.json', 'README.md', 'LICENSE', 'CHANGELOG.md', 'THIRD_PARTY_NOTICES.md']);
 const allowed = (p) => always.has(p) || /^dist\/.+\.(js|d\.ts|css)$/.test(p);

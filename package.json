@@ -819,6 +819,10 @@
       "types": "./dist/earnings-calendar/EarningsCalendar.d.ts",
       "default": "./dist/earnings-calendar/EarningsCalendar.js"
     },
+    "./punji-icon": {
+      "types": "./dist/punji-icon/PunjiIcon.d.ts",
+      "default": "./dist/punji-icon/PunjiIcon.js"
+    },
     "./css/*.css": {
       "types": "./dist/css/*.css.d.ts",
       "default": "./dist/css/*.css"

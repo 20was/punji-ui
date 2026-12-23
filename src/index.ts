@@ -291,3 +291,4 @@ export * from './risk-return-scatter/RiskReturnScatter.tsx';
 export * from './yield-curve-chart/YieldCurveChart.tsx';
 export * from './style-grid/StyleGrid.tsx';
 export * from './seasonality-chart/SeasonalityChart.tsx';
+export * from './punji-icon/PunjiIcon.tsx';
